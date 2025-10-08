@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "68e58ca8b1618a132d32df13"
+  },
+  "user": "Danae",
+  "comment": "First local connection!",
+  "rating": 5
+},
+{
+  "_id": {
+    "$oid": "68e58eaefb4887613213db07"
+  },
+  "user": "Danae",
+  "comment": "First local connection!",
+  "rating": 5
+},
+{
+  "_id": {
+    "$oid": "68e593411c82d858cc4db924"
+  },
+  "user": "Danae",
+  "comment": "First local connection!",
+  "rating": 5
+},
+{
+  "_id": {
+    "$oid": "68e5934905a87a0f3e094fd4"
+  },
+  "user": "Danae",
+  "comment": "First local connection!",
+  "rating": 5
+}]
